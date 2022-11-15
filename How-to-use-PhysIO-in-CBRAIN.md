@@ -20,6 +20,8 @@ This is currently only supported for Philips and BIDS format physlog files and t
 
 - Set **Logfile vendor** to "Philips" or "BIDS" depending on the format of your physlog data (.txt or .log for Philips, .tsv for BIDS). 
 
+<img src="https://github.com/dariusvalevicius/PhysIO_CBRAIN/blob/master/docs/guide/physio_bids_1.png" height="450">
+
 - Leave **Cardiac logfile**, **Respiration logfile**, and **Cardiac and Respiratory logfile** blank. These will be read automatically from the input directory, assuming that the naming scheme is consistent and BIDS-valid for BOLD files and physlog files.
 
 - For the rest, set the desired parameters.
