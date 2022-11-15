@@ -49,6 +49,9 @@ This case is similar to the native MATLAB version of PhysIO. The user must separ
 
 - If your physlogfile contains cardiac data only, select it for **Cardiac Logfile**. If it is respiratory data only, select it for **Respiration Logfile**. OR, if it contains both, select it for **Cardiac and Respiratory File**.
 
+![](https://github.com/dariusvalevicius/PhysIO_CBRAIN/blob/master/docs/guide/physio_manual_1.png)
+<img src="https://github.com/dariusvalevicius/PhysIO_CBRAIN/blob/master/docs/guide/physio_manual_1.png" height="150">
+
 ### Output
 
 The PhysIO output will be placed in a single file collection in your project.
