@@ -30,5 +30,25 @@ The output of BIDS directory processing will have a BIDS-valid derivatives struc
 
 The [model]_corrected.nii.gz images will be in the place of the rawdata images, and additional PhysIO outputs and diagnostic information will be placed inside subdirectories.
 
+## Case 2 usage: Manual input
+
+This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
+
+## Requirements
 
 
+### Task Parameters
+
+- **Use Case:** Select manual_input.
+
+- **FMRI Input:** Select your fMRI file in .nii or .nii.gz format.
+
+### Log file parameters
+
+- Set **Logfile vendor** to the appropriate physlogfile vendor format.
+
+- If your physlogfile contains cardiac data only, select it for **Cardiac Logfile**. If it is respiratory data only, select it for **Respiration Logfile**. OR, if it contains both, select it for **Cardiac and Respiratory File**.
+
+### Output
+
+The PhysIO output will be placed in a single file collection in your project.
