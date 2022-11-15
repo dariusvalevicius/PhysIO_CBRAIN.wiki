@@ -33,9 +33,6 @@ The [model]_corrected.nii.gz images will be in the place of the rawdata images, 
 
 This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
 
-## Requirements
-
-
 ### Task Parameters
 
 - **Use Case:** Select manual_input.
