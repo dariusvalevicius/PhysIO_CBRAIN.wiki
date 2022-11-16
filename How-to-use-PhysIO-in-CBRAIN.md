@@ -4,13 +4,15 @@ PhysIO on CBRAIN has two use cases: a BIDS single subject as input (bids_directo
 
 ## Case 1: BIDS directory
 
+This is currently only supported for Philips and BIDS format physlog files and there are no plans to expand to other file formats. It is recommended to convert your physlog data to BIDS format (.tsv) when organizing your data into a BIDS directory.
+
 ### Requirements
 
 - A single file collection, which is either a single BIDS subject or a BIDS dataset.
 
-Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
+### Instructions
 
-This is currently only supported for Philips and BIDS format physlog files and there are no plans to expand to other file formats. It is recommended to convert your physlog data to BIDS format (.tsv) when organizing your data into a BIDS directory.
+Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
 
 ### Task Parameters
 
@@ -33,12 +35,16 @@ The [model]_corrected.nii.gz images will be in the place of the rawdata images, 
 
 ## Case 2: Manual input
 
+This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
+
 ### Requirements
 
 - An fMRI run in NIfTI format.
 - A physiological logfile containing cardiac and/or respiratory data.
 
-This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
+### Instructions
+
+Select your fMRI file and physlogfile and launch TAPAS_PhysIO.
 
 ### Task Parameters
 
