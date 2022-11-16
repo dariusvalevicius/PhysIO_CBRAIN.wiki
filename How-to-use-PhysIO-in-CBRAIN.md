@@ -10,8 +10,6 @@ This is currently only supported for Philips and BIDS format physlog files and t
 
 - A single file collection, which is either a single BIDS subject or a BIDS dataset.
 
-### Instructions
-
 Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
 
 ### Task Parameters
@@ -41,8 +39,6 @@ This case is similar to the native MATLAB version of PhysIO. The user must separ
 
 - An fMRI run in NIfTI format.
 - A physiological logfile containing cardiac and/or respiratory data.
-
-### Instructions
 
 Select your fMRI file and physlogfile and launch TAPAS_PhysIO.
 
