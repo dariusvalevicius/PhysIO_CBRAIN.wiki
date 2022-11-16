@@ -1,10 +1,12 @@
 This page will walk through the process of running a PhysIO task through the CBRAIN interface.
 
-## Requirements
-
 PhysIO on CBRAIN has two use cases: a BIDS single subject as input (bids_directory), or the individual BOLD and physlog files (manual_input).
 
 ## Case 1: BIDS directory
+
+### Requirements
+
+- A single file collection, which is either a single BIDS subject or a BIDS dataset.
 
 Select your BIDS single subject directory or dataset and launch TAPAS_PhysIO.
 
@@ -30,6 +32,11 @@ The output of BIDS directory processing will have a BIDS-valid derivatives struc
 The [model]_corrected.nii.gz images will be in the place of the rawdata images, and additional PhysIO outputs and diagnostic information will be placed inside subdirectories.
 
 ## Case 2: Manual input
+
+### Requirements
+
+- An fMRI run in NIfTI format.
+- A physiological logfile containing cardiac and/or respiratory data.
 
 This case is similar to the native MATLAB version of PhysIO. The user must separately input an fMRI run and a physlogfile to be analyzed.
 
